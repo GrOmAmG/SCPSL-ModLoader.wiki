@@ -1,10 +1,10 @@
 Example for Plugin:
-`
+```CSharp
 static class Mod
   {
     public static void OnLoad()
     {
-      Debug.Log("Loaded");
+      GameConsole.Console.singleton.AddLog("Example Mod is Work", Color.green, false);
     }
   }
-`
+```
