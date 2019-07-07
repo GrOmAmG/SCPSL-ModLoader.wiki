@@ -8,3 +8,4 @@ static class Mod
     }
   }
 ```
+HarmonyPatchs will be autoinjected!
